@@ -29,14 +29,6 @@
   <a href="https://github.com/joanium/joanium/discussions">💬 Discussions</a>
 </p>
 
-<p align="center">
-  <a href="https://joanium.com">🌐 Website</a> ·
-  <a href="https://joanium.com/docs">📖 Docs</a> ·
-  <a href="https://joanium.com/marketplace">🛍️ Marketplace</a> ·
-  <a href="https://www.joanium.com/download">⬇️ Download</a> ·
-  <a href="https://github.com/joanium/joanium/discussions">💬 Discussions</a>
-</p>
-
 ---
 
 ## ✨ What is Joanium Personas?
